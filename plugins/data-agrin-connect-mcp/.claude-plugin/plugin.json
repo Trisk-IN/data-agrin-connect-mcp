@@ -1,0 +1,8 @@
+{
+  "name": "data-agrin-connect-mcp",
+  "displayName": "Data Agrin Connect MCP",
+  "version": "0.1.0",
+  "description": "Consulte e atualize atendimentos, leads e campanhas do Data Agrin Connect pelo seu assistente de IA, com as mesmas permissões que você tem no Connect.",
+  "author": { "name": "Data Agrin", "url": "https://dataagrin.com.br" },
+  "keywords": ["atendimento", "whatsapp", "leads", "campanhas", "crm"]
+}

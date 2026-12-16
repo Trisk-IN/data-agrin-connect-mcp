@@ -1,0 +1,11 @@
+{
+  "name": "data-agrin",
+  "owner": { "name": "Data Agrin" },
+  "plugins": [
+    {
+      "name": "data-agrin-connect-mcp",
+      "source": "plugins/data-agrin-connect-mcp",
+      "description": "Consulte e atualize atendimentos, leads e campanhas do Data Agrin Connect pelo seu assistente de IA, com as mesmas permissões que você tem no Connect."
+    }
+  ]
+}

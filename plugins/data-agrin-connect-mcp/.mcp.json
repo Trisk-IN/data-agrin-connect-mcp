@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "data-agrin-connect": {
+      "type": "http",
+      "url": "https://app-connect.dataagrin.com.br/mcp"
+    }
+  }
+}
