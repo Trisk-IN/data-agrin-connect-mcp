@@ -36,6 +36,16 @@ for (const file of ['.mcp.json', 'mcp.json']) {
   check(!servers[0].headers && !servers[0].env, `${file}: não pode levar cabeçalho nem variável`);
 }
 
+// Exigências das listas oficiais do Claude e do Grok.
+for (const [label, manifest] of Object.entries({ claude, grok })) {
+  check(manifest.license === 'MIT', `${label}: falta a licença no manifesto`);
+}
+check(existsSync(join(ROOT, 'LICENSE')), 'Falta LICENSE na pasta do plugin');
+check(existsSync(join(ROOT, claude.icon)), 'O ícone do manifesto não existe');
+for (const file of ['GUIA.md', 'PRIVACIDADE.md']) check(existsSync(file), `Falta ${file}`);
+const words = readFileSync(join(ROOT, 'README.md'), 'utf8').split(/\s+/).length;
+check(words >= 40, 'O README do plugin precisa de ao menos 40 palavras');
+
 const tools = new Set(Object.values(json('contract/tools.json')).flat());
 for (const folder of readdirSync(join(ROOT, 'skills'))) {
   const text = readFileSync(join(ROOT, 'skills', folder, 'SKILL.md'), 'utf8');
@@ -58,6 +68,7 @@ const walk = (dir) =>
     return statSync(path).isDirectory() ? walk(path) : [path];
   });
 for (const path of walk(ROOT)) {
+  check(statSync(path).size < 256 * 1024, `${path}: acima de 256 KiB`);
   check(!FORBIDDEN.test(readFileSync(path, 'utf8')), `${path}: endereço de teste ou segredo`);
 }
 

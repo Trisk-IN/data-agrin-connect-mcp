@@ -11,6 +11,9 @@ Pacote instalado pelo cliente final no assistente de IA. O servidor MCP, o OAuth
 - Versão igual no `package.json` e nos dois `plugin.json`.
 - Textos em pt-BR, em linguagem de quem opera a empresa.
 
+- O plugin vai para as listas oficiais do Claude e do Grok. README, LICENSE e ícone ficam dentro da pasta do plugin, porque a verificação lê só essa pasta.
+- `PRIVACIDADE.md` é a política pública do conector. Mudou o que é enviado ou guardado, ela muda junto.
+
 ## Comandos
 
 - `npm run check`: manifestos, endereço, skills e conteúdo proibido. Roda no CI.

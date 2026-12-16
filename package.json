@@ -1,6 +1,6 @@
 {
   "name": "data-agrin-connect-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Plugin Data Agrin Connect MCP para assistentes de IA",
@@ -10,5 +10,6 @@
   "scripts": {
     "check": "node scripts/check.mjs",
     "build:dev": "node scripts/build-dev.mjs"
-  }
+  },
+  "license": "MIT"
 }
