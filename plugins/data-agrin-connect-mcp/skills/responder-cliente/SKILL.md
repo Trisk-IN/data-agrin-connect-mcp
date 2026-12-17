@@ -18,6 +18,7 @@ O mesmo resumo com código vale para `connect_iniciar_conversa` e `connect_encer
 - Ao encerrar, pergunte o resultado. Avise que o cliente pode receber a pesquisa de satisfação.
 - Janela de 24 horas fechada no WhatsApp oficial: só sai template aprovado. Explique e ofereça um de `connect_listar_templates`.
 - Canal fora do ar ou cliente que pediu para não receber: diga o motivo e pare. Não tente por outro número.
+- Sem confirmação de que a mensagem saiu: confira em `connect_ler_conversa` antes de oferecer um novo envio. Repetir pode mandar duas vezes.
 
 ## Regras
 

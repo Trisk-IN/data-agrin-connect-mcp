@@ -7,7 +7,9 @@ O plugin liga o seu assistente de IA ao Data Agrin Connect. Você pede em portug
 ## Antes de começar
 
 1. Um gestor liga os assistentes de IA no Connect, em **Configurações**, **Integrações**.
-2. Sua conta precisa da permissão para conectar um assistente. Por padrão, só o Gestor de empresa tem.
+2. Sua conta precisa da permissão para conectar um assistente. Por padrão, só o Gestor de empresa tem. Para dar a outra pessoa, use **Configurações**, **Papéis de acesso**.
+
+![Integrações com os assistentes de IA ligados e a lista de quem está conectado](imagens/integracoes.png)
 
 ## Instalar no Claude
 
@@ -37,6 +39,16 @@ Esse caminho traz as ferramentas, sem as skills. Ele ainda será testado no Grok
 3. Escolha **Só consultar** ou **Consultar e alterar** e marque os itens. Nenhuma alteração vem marcada.
 4. Autorize.
 
+![Tela de autorização com a lista de empresas e os itens que o assistente pode consultar e alterar](imagens/autorizar.png)
+
+Um item com cadeado não vale para aquela empresa, porque o seu papel lá não permite.
+
+## Antes de uma mudança importante
+
+Enviar mensagem, encerrar conversa, ativar campanha, importar e excluir pedem duas etapas. Primeiro o assistente mostra o que vai acontecer. Só depois do seu sim ele executa. O resumo vale por 5 minutos e deixa de valer se algo mudar nesse meio tempo.
+
+As outras alterações, como criar um lead ou pausar uma campanha, são feitas na hora.
+
 ## Exemplos de pedidos
 
 - "Quais clientes estão esperando resposta há mais de uma hora?"
@@ -44,22 +56,36 @@ Esse caminho traz as ferramentas, sem as skills. Ele ainda será testado no Grok
 - "Cadastre este contato como lead na etapa Novo e anote que ele pediu orçamento."
 - "Como foi o atendimento da semana passada, comparado com o prazo de resposta?"
 
+- "Importe esta planilha na lista Feira de março e me mostre as linhas com erro."
+- "Pause a campanha de volta às aulas."
+
 Com mais de uma empresa conectada, diga em qual delas. Se você não disser, o assistente pergunta.
+
+## Limites
+
+- 60 pedidos por minuto, sendo até 10 alterações.
+- 10 ativações de campanha, importações e exclusões em massa por hora.
+- 200 leads por importação. Planilha maior vai em partes.
+- Excluir todos os leads da empresa, só na tela do Connect.
 
 ## Se algo não funcionar
 
-| O que aparece                           | O que fazer                                                                             |
-| --------------------------------------- | --------------------------------------------------------------------------------------- |
-| Nenhuma empresa liberada                | Peça ao gestor para ligar os assistentes em Integrações ou conceder a permissão a você. |
-| Acesso não liberado                     | Abra **Conta**, **Assistentes de IA** e marque o item.                                  |
-| Seu papel não permite                   | Fale com quem administra os papéis de acesso da empresa.                                |
-| Esta conexão só consulta                | Conecte de novo e escolha **Consultar e alterar**.                                      |
-| Janela de 24 horas fechada              | No WhatsApp oficial, só um template aprovado pode ser enviado.                          |
-| O assistente pede para entrar outra vez | A autorização venceu ou a senha mudou. Entre de novo.                                   |
+| O que aparece                             | O que fazer                                                                             |
+| ----------------------------------------- | --------------------------------------------------------------------------------------- |
+| Nenhuma empresa liberada                  | Peça ao gestor para ligar os assistentes em Integrações ou conceder a permissão a você. |
+| Acesso não liberado                       | Abra **Conta**, **Assistentes de IA** e marque o item.                                  |
+| Seu papel não permite                     | Fale com quem administra os papéis de acesso da empresa.                                |
+| Esta conexão só consulta                  | Conecte de novo e escolha **Consultar e alterar**.                                      |
+| Janela de 24 horas fechada                | No WhatsApp oficial, só um template aprovado pode ser enviado.                          |
+| Muitos pedidos em um minuto               | Espere um minuto e peça de novo.                                                        |
+| Não há confirmação de que a mensagem saiu | Abra a conversa no Connect antes de pedir o envio outra vez.                            |
+| O assistente pede para entrar outra vez   | A autorização venceu ou a senha mudou. Entre de novo.                                   |
 
 ## Encerrar
 
 Em **Conta**, **Assistentes de IA**, você edita os acessos, retira uma empresa ou encerra a conexão. Vale no pedido seguinte.
+
+![Conta com o assistente conectado, o acesso em cada empresa e o botão Encerrar conexão](imagens/conta.png)
 
 ## Suporte
 
