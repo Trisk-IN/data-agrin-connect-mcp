@@ -2,8 +2,6 @@
 
 O plugin liga o seu assistente de IA ao Data Agrin Connect. Você pede em português, e ele consulta ou altera os dados da sua empresa dentro das permissões que você já tem.
 
-> O servidor do Connect ainda não está no ar. A conexão não funciona até a liberação.
-
 ## Antes de começar
 
 1. Um gestor liga os assistentes de IA no Connect, em **Configurações**, **Integrações**.

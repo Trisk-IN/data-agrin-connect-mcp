@@ -2,8 +2,6 @@
 
 Plugin que liga o seu assistente de IA ao Data Agrin Connect. Depois de conectar, você pede em português para consultar conversas, leads, campanhas e relatórios, ou para fazer alterações, sem trocar de tela.
 
-> **Em preparação.** O pacote está pronto para instalação, mas o servidor do Connect ainda não está no ar. A conexão não funciona até a liberação.
-
 Veja o [guia de instalação e uso](GUIA.md).
 
 ## O que o assistente pode fazer
