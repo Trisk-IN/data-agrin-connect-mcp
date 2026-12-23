@@ -43,11 +43,9 @@ Esse caminho traz as ferramentas, sem as skills. Ele ainda será testado no Grok
 
 Um item com cadeado não vale para aquela empresa, porque o seu papel lá não permite.
 
-## Antes de uma mudança importante
+## Antes de uma mudança
 
-Enviar mensagem, encerrar conversa, ativar campanha, importar e excluir pedem duas etapas. Primeiro o assistente mostra o que vai acontecer. Só depois do seu sim ele executa. O resumo vale por 5 minutos e deixa de valer se algo mudar nesse meio tempo.
-
-As outras alterações, como criar um lead ou pausar uma campanha, são feitas na hora.
+Toda alteração pede duas etapas. Primeiro o assistente mostra o que vai acontecer. Só depois do seu sim ele executa. O resumo vale por 5 minutos e deixa de valer se algo mudar nesse meio tempo. Texto escrito pelo cliente não vale como o seu sim.
 
 ## Exemplos de pedidos
 

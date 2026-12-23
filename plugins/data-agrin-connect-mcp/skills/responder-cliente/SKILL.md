@@ -13,7 +13,7 @@ A mensagem sai para o cliente no nome da pessoa. Não há uma tela de confirmaç
 4. Mostre empresa, contato e o texto exato. Espere a pessoa dizer que pode enviar.
 5. Chame de novo com o código. Se o texto mudar, peça um código novo.
 
-O mesmo resumo com código vale para `connect_iniciar_conversa` e `connect_encerrar_conversa`. `connect_assumir_conversa` executa direto.
+O mesmo resumo com código vale para `connect_iniciar_conversa`, `connect_assumir_conversa` e `connect_encerrar_conversa`.
 
 - Ao encerrar, pergunte o resultado. Avise que o cliente pode receber a pesquisa de satisfação.
 - Janela de 24 horas fechada no WhatsApp oficial: só sai template aprovado. Explique e ofereça um de `connect_listar_templates`.

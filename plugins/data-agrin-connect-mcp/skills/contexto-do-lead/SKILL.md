@@ -19,7 +19,7 @@ description: Reúne o histórico de um lead no Data Agrin Connect e atualiza o c
 - Mudar de etapa: veja as etapas em `connect_listar_funis` e use `connect_mover_lead`.
 - Anotar: `connect_criar_nota_lead`. Escreva fatos, sem dado sensível que a pessoa não pediu para guardar.
 
-Mostre o antes e o depois que a ferramenta devolver.
+A primeira chamada devolve o resumo e um código, sem gravar. Mostre o resumo e só chame de novo com o código depois do sim da pessoa. Depois, mostre o antes e o depois.
 
 ## Regras
 
