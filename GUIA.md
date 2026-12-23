@@ -11,10 +11,12 @@ O plugin liga o seu assistente de IA ao Data Agrin Connect. Você pede em portug
 
 ## Instalar no Claude
 
-1. Abra https://claude.ai/customize/plugins e adicione um marketplace com o endereço `https://github.com/Trisk-IN/data-agrin-connect-mcp`.
-2. Instale **Data Agrin Connect MCP** e conecte.
+1. No Claude, abra o diretório de plugins e procure **Data Agrin Connect MCP**.
+2. Instale o plugin e conecte com a sua conta do Connect.
 
-Em planos Team e Enterprise, um administrador precisa adicionar o conector para a organização antes.
+Enquanto o plugin ainda não aparece no diretório, abra https://claude.ai/customize/plugins, adicione um marketplace com o endereço `https://github.com/Trisk-IN/data-agrin-connect-mcp` e instale **Data Agrin Connect MCP**.
+
+Em planos Team e Enterprise, o proprietário da organização precisa adicionar o conector antes. Sem isso, o membro vê que o plugin não está disponível para a organização.
 
 No Claude Code:
 
@@ -22,6 +24,8 @@ No Claude Code:
 claude plugin marketplace add Trisk-IN/data-agrin-connect-mcp
 claude plugin install data-agrin-connect-mcp@data-agrin
 ```
+
+A versão de teste, **Data Agrin Connect MCP (teste)**, fala com o ambiente de desenvolvimento. Ela fica só no marketplace da organização e não entra no diretório público.
 
 ## Adicionar no Grok Bot
 
