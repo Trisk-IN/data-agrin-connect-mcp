@@ -1,32 +1,41 @@
-// Gera em dist/dev um marketplace só com o plugin de teste, para instalar no Claude Code.
-import { cpSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+// Gera em dist/dev uma cópia do marketplace apontando para o ambiente de teste.
+// A cópia tem outro nome, para não ocupar o lugar do plugin de produção.
+// dist/ não entra no git: o host de teste não fica no pacote público.
+import { cpSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const NAME_DEV = 'data-agrin-connect-mcp-dev';
+const URL_DEV = 'https://app-dev-connect.dataagrin.com.br/mcp';
+const NAME = 'data-agrin-connect-mcp';
 const OUT = join('dist', 'dev');
 
 rmSync(OUT, { recursive: true, force: true });
-mkdirSync(join(OUT, '.claude-plugin'), { recursive: true });
-mkdirSync(join(OUT, 'plugins'), { recursive: true });
-cpSync(join('plugins', NAME_DEV), join(OUT, 'plugins', NAME_DEV), { recursive: true });
-writeFileSync(
-  join(OUT, '.claude-plugin', 'marketplace.json'),
-  `${JSON.stringify(
-    {
-      name: 'data-agrin-dev',
-      description: 'Plugin de teste do Data Agrin Connect',
-      owner: { name: 'Data Agrin' },
-      plugins: [
-        {
-          name: NAME_DEV,
-          source: `./plugins/${NAME_DEV}`,
-          description:
-            'Versão de teste: consulte e atualize o ambiente de desenvolvimento do Data Agrin Connect pelo seu assistente de IA.',
-        },
-      ],
-    },
-    null,
-    2
-  )}\n`
-);
-console.log(`Pacote de teste em ${OUT} (https://app-dev-connect.dataagrin.com.br/mcp).`);
+for (const dir of ['.claude-plugin', '.cursor-plugin', 'plugins']) {
+  cpSync(dir, join(OUT, dir), { recursive: true });
+}
+
+const edit = (path, change) => {
+  const file = join(OUT, path);
+  const data = JSON.parse(readFileSync(file, 'utf8'));
+  change(data);
+  writeFileSync(file, `${JSON.stringify(data, null, 2)}\n`);
+};
+const plugin = join('plugins', NAME);
+
+for (const dir of ['.claude-plugin', '.cursor-plugin']) {
+  edit(join(dir, 'marketplace.json'), (data) => {
+    data.name = 'data-agrin-dev';
+    data.plugins[0].name = `${NAME}-dev`;
+  });
+  edit(join(plugin, dir, 'plugin.json'), (data) => {
+    data.name = `${NAME}-dev`;
+    if (data.displayName) data.displayName += ' (teste)';
+  });
+}
+for (const file of ['.mcp.json', 'mcp.json']) {
+  edit(join(plugin, file), (data) => {
+    data.mcpServers = {
+      'data-agrin-connect-dev': { ...data.mcpServers['data-agrin-connect'], url: URL_DEV },
+    };
+  });
+}
+console.log(`Pacote de teste em ${OUT} (${URL_DEV}).`);

@@ -25,8 +25,6 @@ claude plugin marketplace add Trisk-IN/data-agrin-connect-mcp
 claude plugin install data-agrin-connect-mcp@data-agrin
 ```
 
-A versão de teste, **Data Agrin Connect MCP (teste)**, fala com o ambiente de desenvolvimento. Ela fica só no marketplace da organização e não entra no diretório público.
-
 ## Adicionar no Grok Bot
 
 1. No aplicativo, escolha adicionar um conector personalizado do tipo **Remote HTTPS**.

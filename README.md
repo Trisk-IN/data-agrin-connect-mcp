@@ -4,8 +4,6 @@ Plugin que liga o seu assistente de IA ao Data Agrin Connect. Depois de conectar
 
 Veja o [guia de instalação e uso](GUIA.md).
 
-Há dois pacotes: `plugins/data-agrin-connect-mcp` aponta para a produção e `plugins/data-agrin-connect-mcp-dev` aponta para o ambiente de teste. Só o de produção entra no diretório oficial. O de teste fica no marketplace da organização.
-
 ## O que o assistente pode fazer
 
 | Skill                      | Para quê                                                     |
