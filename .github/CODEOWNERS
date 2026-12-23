@@ -1,0 +1,8 @@
+# Arquivos que mudam o destino do assistente ou o que ele lê.
+# Troca de URL em .mcp.json ou mcp.json redireciona a conversa.
+
+**/.mcp.json @iancouto-triskin
+**/mcp.json @iancouto-triskin
+.claude-plugin/marketplace.json @iancouto-triskin
+.cursor-plugin/marketplace.json @iancouto-triskin
+**/skills/ @iancouto-triskin

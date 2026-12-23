@@ -5,7 +5,7 @@ description: Administra usuários, papéis de acesso, canais e templates do Data
 
 # Administrar a empresa
 
-Estas ações executam direto, sem código. Antes de chamar, diga o que vai mudar e espere a pessoa confirmar.
+Toda alteração pede duas chamadas. A primeira devolve o resumo e um código, sem gravar. Mostre o resumo e só chame de novo com o código depois do sim da pessoa.
 
 ## Usuários e papéis
 

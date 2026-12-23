@@ -13,7 +13,7 @@ Use `connect_listar_campanhas`, `connect_ver_campanha` e `connect_relatorio_camp
 
 1. Veja canais, listas, variáveis e templates em `connect_opcoes_de_campanha`.
 2. Confirme nome, público, canal, texto e validade da oferta.
-3. `connect_criar_campanha` grava um **rascunho**. Nada é enviado. Agendar a data é feito na tela do Connect.
+3. `connect_criar_campanha` grava um **rascunho**. A primeira chamada só mostra o rascunho e um código. Mostre e espere o sim. Chame de novo com o código. Nada é enviado. Agendar a data é feito na tela do Connect.
 
 Para texto reaproveitável, use `connect_salvar_template_campanha`. Template do WhatsApp oficial é `connect_salvar_template_whatsapp` e depende da aprovação da Meta.
 
@@ -29,7 +29,7 @@ Número em zona amarela ou vermelha na Meta impede ativar. Explique e não procu
 
 ## Pausar
 
-`connect_pausar_campanha` vale na hora para os envios que ainda não saíram.
+`connect_pausar_campanha` pede duas chamadas. A primeira mostra a campanha e um código. Depois do sim, chame de novo com o código. Vale para os envios que ainda não saíram.
 
 ## Regras
 
