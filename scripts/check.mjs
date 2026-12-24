@@ -41,7 +41,9 @@ for (const [label, manifest] of Object.entries({ claude, grok })) {
   check(manifest.license === 'MIT', `${label}: falta a licença no manifesto`);
 }
 check(existsSync(join(ROOT, 'LICENSE')), 'Falta LICENSE na pasta do plugin');
-check(existsSync(join(ROOT, claude.icon)), 'O ícone do manifesto não existe');
+for (const icon of [claude.icon, grok.logo]) {
+  check(existsSync(join(ROOT, icon)), `O ícone ${icon} não existe`);
+}
 for (const file of ['GUIA.md', 'PRIVACIDADE.md']) check(existsSync(file), `Falta ${file}`);
 const words = readFileSync(join(ROOT, 'README.md'), 'utf8').split(/\s+/).length;
 check(words >= 40, 'O README do plugin precisa de ao menos 40 palavras');
