@@ -87,4 +87,4 @@ Em **Conta**, **Assistentes de IA**, você edita os acessos, retira uma empresa 
 
 ## Suporte
 
-contato@dataagrin.com
+dev@triskin.tech

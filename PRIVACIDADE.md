@@ -58,4 +58,4 @@ Quem quiser acessar, corrigir ou apagar os próprios dados deve procurar a empre
 
 ## Contato
 
-contato@dataagrin.com
+dev@triskin.tech

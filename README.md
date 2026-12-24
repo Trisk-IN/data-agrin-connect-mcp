@@ -24,7 +24,7 @@ O assistente segue as suas permissões em cada empresa e só usa os itens que vo
 - Este pacote não guarda senha, chave nem dado de cliente.
 - Para encerrar, abra **Conta**, **Assistentes de IA** no Connect. O acesso para no pedido seguinte.
 
-Texto completo em [PRIVACIDADE.md](PRIVACIDADE.md). Suporte: contato@dataagrin.com
+Texto completo em [PRIVACIDADE.md](PRIVACIDADE.md). Suporte: dev@triskin.tech
 
 ## Licença
 

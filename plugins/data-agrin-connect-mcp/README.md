@@ -79,4 +79,4 @@ Seus pedidos ao Connect vão para o endereço acima. O que o assistente consulta
 ## Ajuda
 
 - [Guia de instalação e uso](https://github.com/Trisk-IN/data-agrin-connect-mcp/blob/main/GUIA.md)
-- Suporte: contato@dataagrin.com
+- Suporte: dev@triskin.tech
