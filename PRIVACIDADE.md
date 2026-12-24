@@ -1,6 +1,6 @@
 # Privacidade — Data Agrin Connect MCP
 
-Atualizado em 16 de dezembro de 2026. Vale a partir da liberação do conector.
+Atualizado em 24 de dezembro de 2026. Vale a partir da liberação do conector.
 
 ## O que o conector faz
 
@@ -31,7 +31,9 @@ O provedor do assistente pode tratar os dados fora do Brasil. Sua empresa deve c
 
 ## Alterações
 
-O que o assistente altera sai no nome de quem conectou e dentro do papel dessa pessoa. O Connect não pede outra confirmação. Libere só o que você quer que ele faça.
+O que o assistente altera sai no nome de quem conectou e dentro do papel dessa pessoa. Libere só o que você quer que ele faça.
+
+Toda alteração tem duas etapas. Primeiro o Connect devolve ao assistente um resumo e um código, sem gravar nada. A alteração só acontece quando o assistente repete o pedido com esse código, que vale por 5 minutos. Quem mostra o resumo e espera o seu sim é o assistente: não há uma tela de confirmação no Connect.
 
 ## O que o Connect registra
 

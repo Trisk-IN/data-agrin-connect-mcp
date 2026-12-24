@@ -1,7 +1,7 @@
 {
   "name": "data-agrin-connect-mcp",
   "displayName": "Data Agrin Connect MCP",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Consulte e atualize atendimentos, leads e campanhas do Data Agrin Connect pelo seu assistente de IA, com as mesmas permissões que você tem no Connect.",
   "author": {
     "name": "Data Agrin",
@@ -10,7 +10,7 @@
   "homepage": "https://github.com/Trisk-IN/data-agrin-connect-mcp",
   "repository": "https://github.com/Trisk-IN/data-agrin-connect-mcp",
   "license": "MIT",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Trisk-IN/data-agrin-connect-mcp/blob/main/GUIA.md",
   "privacyPolicyUrl": "https://github.com/Trisk-IN/data-agrin-connect-mcp/blob/main/PRIVACIDADE.md",
   "supportUrl": "https://github.com/Trisk-IN/data-agrin-connect-mcp/blob/main/GUIA.md#suporte",

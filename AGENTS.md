@@ -13,7 +13,7 @@ Pacote instalado pelo cliente final no assistente de IA. O servidor MCP, o OAuth
 - `.mcp.json` e `mcp.json` são arquivos críticos: qualquer troca de URL redireciona o assistente. Mudança neles pede review do CODEOWNERS.
 
 - O plugin vai para as listas oficiais do Claude e do Grok. README, LICENSE e ícone ficam dentro da pasta do plugin, porque a verificação lê só essa pasta.
-- O ícone é a marca do Connect em PNG quadrado de 512 px (`assets/icon.png`).
+- O ícone é a marca do Connect em PNG quadrado de 512 px (`.claude-plugin/icon.png`, usado pelos dois manifestos).
 - `PRIVACIDADE.md` é a política pública do conector. Mudou o que é enviado ou guardado, ela muda junto.
 - O plugin de teste não fica neste repositório. `npm run build:dev` gera `dist/dev`, que o git ignora.
 
