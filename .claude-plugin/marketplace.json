@@ -6,7 +6,7 @@
     {
       "name": "data-agrin-connect-mcp",
       "source": "./plugins/data-agrin-connect-mcp",
-      "description": "Consulte e atualize atendimentos, leads e campanhas do Data Agrin Connect pelo seu assistente de IA, com as mesmas permissões que você tem no Connect."
+      "description": "Atendimento pelo WhatsApp, leads e campanhas da sua empresa no Data Agrin Connect, pelo seu assistente de IA. Veja quem espera resposta, resuma conversas, responda clientes, cadastre, importe e exclua leads, dispare campanhas, acompanhe relatórios e administre canais, usuários e acessos. Você escolhe o que liberar, com as mesmas permissões que tem no Connect, e toda alteração mostra um resumo antes de ser feita."
     }
   ]
 }
