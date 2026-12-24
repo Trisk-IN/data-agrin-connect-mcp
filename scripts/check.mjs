@@ -41,9 +41,7 @@ for (const [label, manifest] of Object.entries({ claude, grok })) {
   check(manifest.license === 'MIT', `${label}: falta a licença no manifesto`);
 }
 check(existsSync(join(ROOT, 'LICENSE')), 'Falta LICENSE na pasta do plugin');
-for (const icon of [claude.icon, grok.logo]) {
-  check(existsSync(join(ROOT, icon)), `O ícone ${icon} não existe`);
-}
+check(existsSync(join(ROOT, claude.icon)), `O ícone ${claude.icon} não existe`);
 for (const file of ['GUIA.md', 'PRIVACIDADE.md']) check(existsSync(file), `Falta ${file}`);
 const words = readFileSync(join(ROOT, 'README.md'), 'utf8').split(/\s+/).length;
 check(words >= 40, 'O README do plugin precisa de ao menos 40 palavras');
@@ -68,6 +66,7 @@ check(
 );
 
 // O pacote é instalado pelo cliente: nada de teste nem de segredo dentro dele.
+const IMAGE = /\.(png|jpe?g|gif|webp|svg|ico|woff2?|ttf|otf)\b/i;
 const FORBIDDEN = /-dev-connect|localhost|127\.0\.0\.1|cak_|Bearer |PRIVATE KEY/;
 const walk = (dir) =>
   readdirSync(dir).flatMap((name) => {
@@ -76,8 +75,15 @@ const walk = (dir) =>
   });
 for (const path of walk(ROOT)) {
   check(statSync(path).size < 256 * 1024, `${path}: acima de 256 KiB`);
-  if (path.endsWith('.png')) continue;
-  check(!FORBIDDEN.test(readFileSync(path, 'utf8')), `${path}: endereço de teste ou segredo`);
+  if (path.endsWith('.png')) {
+    check(path === join(ROOT, claude.icon), `${path}: a lista do Claude só aceita a imagem do ícone`);
+    continue;
+  }
+  const text = readFileSync(path, 'utf8');
+  check(!FORBIDDEN.test(text), `${path}: endereço de teste ou segredo`);
+  // A lista do Claude recusa a versão quando outro arquivo do plugin cita o ícone.
+  const isClaudeManifest = path === join(ROOT, '.claude-plugin/plugin.json');
+  check(isClaudeManifest || !IMAGE.test(text), `${path}: só o manifesto do Claude cita imagem`);
 }
 
 if (errors.length) {
