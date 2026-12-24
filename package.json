@@ -1,6 +1,6 @@
 {
   "name": "data-agrin-connect-mcp",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "private": true,
   "type": "module",
   "description": "Plugin Data Agrin Connect MCP para assistentes de IA",
